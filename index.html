@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#111827" />
+    <title>Mobile Strike</title>
+    <link rel="manifest" href="manifest.webmanifest" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <canvas id="game" aria-label="Mobile Strike game"></canvas>
+
+    <div id="menu" class="menu">
+      <div class="brand">
+        <span>MOBILE</span>
+        <strong>STRIKE</strong>
+      </div>
+      <button id="start" class="start-button">START MATCH</button>
+    </div>
+
+    <div id="hud" class="hud hidden">
+      <div class="top-bar">
+        <div class="team team-blue"><span>BLUE</span><b id="blueScore">0</b></div>
+        <div class="round"><span id="timer">02:00</span></div>
+        <div class="team team-red"><b id="redScore">0</b><span>RED</span></div>
+      </div>
+      <div class="health"><span>HP</span><b id="health">100</b></div>
+      <div class="ammo"><b id="ammo">30</b><span>/ 120</span></div>
+      <div id="crosshair"></div>
+    </div>
+
+    <div id="movePad" class="move-pad hidden"><div id="stick"></div></div>
+    <button id="lookZone" class="look-zone hidden" aria-label="Look area"></button>
+    <button id="fire" class="fire-button hidden" aria-label="Fire"><span></span></button>
+    <button id="reload" class="reload-button hidden" aria-label="Reload">↻</button>
+    <div id="message" class="message"></div>
+
+    <script src="game.js"></script>
+  </body>
+</html>

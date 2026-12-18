@@ -1,0 +1,9 @@
+{
+  "name": "Mobile Strike",
+  "short_name": "Strike",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#090d12",
+  "theme_color": "#111827",
+  "orientation": "landscape"
+}
